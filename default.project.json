@@ -1,0 +1,26 @@
+{
+  "name": "Grazzle-Extension-Library",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$path": "src/ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "$className": "ReplicatedStorage"
+    },
+    "ServerScriptService": {
+      "$path": "src/ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "$className": "ServerScriptService"
+    },
+    "ServerStorage": {
+      "$path": "src/ServerStorage",
+      "$ignoreUnknownInstances": true,
+      "$className": "ServerStorage"
+    },
+    "StarterPlayer": {
+      "$path": "src/StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "$className": "StarterPlayer"
+    }
+  }
+}
