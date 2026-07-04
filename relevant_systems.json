@@ -1,0 +1,20 @@
+[
+  {
+    "display_name": "NPC System",
+    "unique_id": "07473040-45dc-4afa-bb24-462e187d10ee",
+    "always_on": true,
+    "isInitiallyChecked": true
+  },
+  {
+    "display_name": "Combat System",
+    "unique_id": "144835c0-4f96-43ea-8707-8429b4f99b22",
+    "always_on": true,
+    "isInitiallyChecked": true
+  },
+  {
+    "display_name": "DamageHandler",
+    "unique_id": "ca59f635-993a-4741-8c81-c9f7370fbf48",
+    "always_on": true,
+    "isInitiallyChecked": true
+  }
+]

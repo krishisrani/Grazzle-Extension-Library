@@ -1,0 +1,22 @@
+[
+  {
+    "display_name": "GazelleWalkAnimation",
+    "file_path": "To_Upload_By_User/Animations/GazelleWalkAnimation.rbxm",
+    "instruction_token": "rbxassetid://121625981605910"
+  },
+  {
+    "display_name": "GazelleRunAnimation",
+    "file_path": "To_Upload_By_User/Animations/GazelleRunAnimation.rbxm",
+    "instruction_token": "rbxassetid://94481586305254"
+  },
+  {
+    "display_name": "GazelleIdleAnimation",
+    "file_path": "To_Upload_By_User/Animations/GazelleIdleAnimation.rbxm",
+    "instruction_token": "rbxassetid://70522732245658"
+  },
+  {
+    "display_name": "GazelleAttackAnimation",
+    "file_path": "To_Upload_By_User/Animations/GazelleAttackAnimation.rbxm",
+    "instruction_token": "rbxassetid://131158441552825"
+  }
+]

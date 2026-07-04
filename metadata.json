@@ -1,0 +1,6 @@
+{
+  "name": "Gazelle Extension",
+  "description": "Gazelle NPC for the NPC System: quadruped rig, idle/walk/run animation pack, and headbutt attack. Extension only - no changes to the NPC System core.",
+  "version_number": "1.1.0",
+  "created_by": "Superbullet"
+}
